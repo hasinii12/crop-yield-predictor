@@ -1,0 +1,32 @@
+# Core ML
+scikit-learn>=1.4.0
+lightgbm>=4.3.0
+xgboost>=2.0.0
+optuna>=3.6.0
+shap>=0.45.0
+
+# Data
+pandas>=2.2.0
+numpy>=1.26.0
+category_encoders>=2.6.0
+
+# Experiment tracking
+mlflow>=2.12.0
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+
+# Dashboard
+streamlit>=1.35.0
+plotly>=5.21.0
+
+# Drift monitoring
+evidently>=0.4.30
+
+# Utils
+requests>=2.32.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
